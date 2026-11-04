@@ -1,2 +1,4 @@
 # Machine-Learning-Course
-Save
+
+## ІПЗм-26-1
+## Ліщук О. В.
